@@ -6,7 +6,9 @@
 
 ## 受け取り方
 
-### [セットアップを受け取る（0.1.0 β版、約96MB）](https://github.com/sora2424/fraxis-canvas-update/raw/refs/heads/canvas-setup/FRAXIS_Canvas_0.1.0_Setup.exe)
+### [セットアップを受け取る（β版、約96MB）](https://github.com/sora2424/fraxis-canvas-update/raw/refs/heads/canvas-setup/FRAXIS_Canvas_Setup.exe)
+
+いつも、いちばん新しい版が届きます。
 
 1. 受け取ったファイルを開きます。
 2. 「WindowsによってPCが保護されました」と出たら、「詳細情報」→「実行」で進みます。作った人の登録（署名）が、まだ無いためです。
@@ -27,7 +29,7 @@
 |---|---|
 | [canvas-setup](https://github.com/sora2424/fraxis-canvas-update/tree/canvas-setup) | いちばん新しいセットアップ |
 | [updates](https://github.com/sora2424/fraxis-canvas-update/tree/updates) | 新しい版のお知らせと、使い方 |
-| `canvas-0.1.0` など | 版ごとの更新ファイル。アプリが自分で受け取ります |
+| `canvas-0.1.1` など | 版ごとの更新ファイル。アプリが自分で受け取ります |
 | `canvas-base-1` `canvas-ai1-1` など | AI・書体・素材。アプリが自分で受け取ります |
 | [splash](https://github.com/sora2424/fraxis-canvas-update/tree/splash) | 起動画面の絵 |
 
